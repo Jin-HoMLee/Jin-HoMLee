@@ -4,6 +4,8 @@ I’m **Jin-Ho Lee**, an independent builder with an **M.Sc. in Molecular Biotec
 
 > **Make the boundary part of the interface.**
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Jin-HoMLee&theme=0)](https://git-wrapped.com/profiles/Jin-HoMLee)
+
 ## Selected work
 
 <table>
