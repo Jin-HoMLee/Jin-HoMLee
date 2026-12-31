@@ -4,8 +4,6 @@ I’m **Jin-Ho Lee**, an independent builder with an **M.Sc. in Molecular Biotec
 
 > **Make the boundary part of the interface.**
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Jin-HoMLee&theme=0)](https://git-wrapped.com/profiles/Jin-HoMLee)
-
 ## Selected work
 
 <table>
@@ -18,6 +16,8 @@ I’m **Jin-Ho Lee**, an independent builder with an **M.Sc. in Molecular Biotec
     <td><strong><a href="https://github.com/Jin-HoMLee/splice-neoepitope-pipeline">Splice Neoepitope Pipeline</a></strong><br>Reproducible workflow tooling for turning splice-aware evidence into candidate neoepitope analyses.</td>
   </tr>
 </table>
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Jin-HoMLee&theme=0)](https://git-wrapped.com/profiles/Jin-HoMLee)
 
 ## Intelligent systems, in the open
 
