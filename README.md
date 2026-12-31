@@ -17,7 +17,7 @@ I’m **Jin-Ho Lee**, an independent builder with an **M.Sc. in Molecular Biotec
   </tr>
 </table>
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Jin-HoMLee&theme=0)](https://git-wrapped.com/profiles/Jin-HoMLee)
+[My 2026 GitHub Wrapped](https://git-wrapped.com/profiles/Jin-HoMLee)
 
 ## Intelligent systems, in the open
 
