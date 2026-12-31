@@ -10,11 +10,11 @@ I’m **Jin-Ho Lee**, an independent builder with an **M.Sc. in Molecular Biotec
 
 <table>
   <tr>
-    <td width="96" align="center"><a href="https://github.com/Jin-HoMLee/badminton-vision"><img src="assets/badminton-mark.svg" width="72" alt="Badminton Vision mark"></a></td>
+    <td width="96" align="center"><a href="https://github.com/Jin-HoMLee/badminton-vision"><img src="assets/badminton-mark.svg" width="72" alt="Badminton Vision"></a></td>
     <td><strong><a href="https://github.com/Jin-HoMLee/badminton-vision">Badminton Vision</a></strong><br>Local-first video analysis and labeling for badminton rallies, designed to keep review fast, inspectable, and close to the source.</td>
   </tr>
   <tr>
-    <td width="96" align="center"><a href="https://github.com/Jin-HoMLee/splice-neoepitope-pipeline"><img src="assets/splice-mark.svg" width="72" alt="Splice Neoepitope Pipeline mark"></a></td>
+    <td width="96" align="center"><a href="https://github.com/Jin-HoMLee/splice-neoepitope-pipeline"><img src="assets/splice-mark.svg" width="72" alt="Splice Neoepitope Pipeline"></a></td>
     <td><strong><a href="https://github.com/Jin-HoMLee/splice-neoepitope-pipeline">Splice Neoepitope Pipeline</a></strong><br>Reproducible workflow tooling for turning splice-aware evidence into candidate neoepitope analyses.</td>
   </tr>
 </table>
